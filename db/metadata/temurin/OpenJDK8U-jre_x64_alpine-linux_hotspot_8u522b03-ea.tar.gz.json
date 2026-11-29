@@ -1,0 +1,40 @@
+{
+  "architecture": "x86_64",
+  "distro": "temurin",
+  "features": [
+    "musl"
+  ],
+  "file_type": "tar.gz",
+  "filename": "OpenJDK8U-jre_x64_alpine-linux_hotspot_8u522b03-ea.tar.gz",
+  "image_type": "jre",
+  "java_version": "8",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-11-29",
+  "md5": "420e9cbbdd511656a491af450b41f78d",
+  "os": "linux",
+  "release_info": {
+    "BUILD_INFO": "OS: Linux Version: 6.17.0-1022-azure",
+    "BUILD_SOURCE": "git:79807011c41277422d6f4b4f84607c0db2c9eefd",
+    "BUILD_SOURCE_REPO": "https://github.com/adoptium/temurin-build.git",
+    "FULL_VERSION": "1.8.0_522-beta-202611282122-b03",
+    "IMAGE_TYPE": "JRE",
+    "IMPLEMENTOR": "Eclipse Adoptium",
+    "JAVA_VERSION": "1.8.0_522",
+    "JVM_VARIANT": "Hotspot",
+    "JVM_VERSION": "25.522-b03",
+    "OS_ARCH": "amd64",
+    "OS_NAME": "Linux",
+    "OS_VERSION": "2.6",
+    "SEMANTIC_VERSION": "8.0.522+3",
+    "SOURCE": ".:git:79e721cb7834+",
+    "SOURCE_REPO": "https://github.com/adoptium/alpine-jdk8u.git"
+  },
+  "release_type": "ea",
+  "sha1": "8890400998de70b5a35e95e54f0f0dc13ab32b2c",
+  "sha256": "793a156c08fe08236ad33b67b359cf836682888675ede0ca52b881d5e57955fb",
+  "sha512": "4d4ff159352ea465dd61d53590a848b1a5475e25863589e821bc95246bbd454af946e0cffd59a4fec791dcbd11bce40cd30687c8c4c36a338c9a929341607bbd",
+  "size": 41801606,
+  "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u522-b03-ea-beta/OpenJDK8U-jre_x64_alpine-linux_hotspot_8u522b03-ea.tar.gz",
+  "vendor": "eclipse",
+  "version": "8u522-b03-ea-beta"
+}
