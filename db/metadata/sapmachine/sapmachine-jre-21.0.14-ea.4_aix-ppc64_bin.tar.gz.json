@@ -1,0 +1,33 @@
+{
+  "architecture": "ppc64",
+  "distro": "sapmachine",
+  "features": null,
+  "file_type": "tar.gz",
+  "filename": "sapmachine-jre-21.0.14-ea.4_aix-ppc64_bin.tar.gz",
+  "image_type": "jre",
+  "java_version": "21.0.14-ea.4",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-11-30",
+  "md5": "93e6a3259d0cef0319288120e2a5a1a3",
+  "os": "aix",
+  "release_info": {
+    "IMPLEMENTOR": "SAP SE",
+    "IMPLEMENTOR_VERSION": "SapMachine",
+    "JAVA_RUNTIME_VERSION": "21.0.14-ea+4",
+    "JAVA_VERSION": "21.0.14",
+    "JAVA_VERSION_DATE": "2027-01-19",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.crypto.ec jdk.crypto.cryptoki jdk.dynalink jdk.httpserver jdk.incubator.vector jdk.jcmd jdk.jdwp.agent jdk.jfr jdk.jsobject jdk.localedata jdk.management jdk.management.agent jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.sapext jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.xml.dom jdk.zipfs",
+    "OS_ARCH": "ppc64",
+    "OS_NAME": "AIX",
+    "SOURCE": ".:git:0bdda2d98bab"
+  },
+  "release_type": "ea",
+  "sha1": "b3fd73da98c5957f2aadd5b34fc0b698f11e7e13",
+  "sha256": "1865cce9569177ca712dc8d4a6718512094b4bc34a1721620ab73c8d0b73f5fa",
+  "sha512": "41a8c0b098b7585e5c56ee7dfe04950916645ed0959009211e4f54fc6eca70b6a64f641ad775b0d42ef69f1ef39edc20ad82a102f738cb0b247a91d2cc7f3da2",
+  "size": 42555097,
+  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B4/sapmachine-jre-21.0.14-ea.4_aix-ppc64_bin.tar.gz",
+  "vendor": "sap",
+  "version": "21.0.14-ea.4"
+}
