@@ -1,0 +1,33 @@
+{
+  "architecture": "x86_64",
+  "distro": "openlogic",
+  "features": [ ],
+  "file_type": "pkg",
+  "filename": "openlogic-openjdk-25.0.5.1+2-mac-x64.pkg",
+  "image_type": "jdk",
+  "java_version": "25.0.5.1+2",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-02",
+  "md5": "4f1ba83735a44037886e041a12c54b69",
+  "os": "macosx",
+  "release_info": {
+    "IMPLEMENTOR": "OpenLogic",
+    "IMPLEMENTOR_VERSION": "OpenLogic-OpenJDK",
+    "JAVA_RUNTIME_VERSION": "25.0.5.1+2-adhoc.admin.jdk25u",
+    "JAVA_VERSION": "25.0.5.1",
+    "JAVA_VERSION_DATE": "2026-11-17",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.jfr javafx.base jdk.unsupported javafx.graphics javafx.controls javafx.fxml javafx.media jdk.unsupported.desktop javafx.swing jdk.jsobject jdk.xml.dom javafx.web jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.cryptoki jdk.crypto.ec jdk.dynalink jdk.internal.ed jdk.editpad jdk.internal.vm.ci jdk.graal.compiler jdk.graal.compiler.management jdk.hotspot.agent jdk.httpserver jdk.incubator.vector jdk.internal.le jdk.internal.md jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jlink jdk.jpackage jdk.jshell jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.sctp jdk.security.auth jdk.security.jgss jfx.incubator.input jfx.incubator.richtext",
+    "OS_ARCH": "x86_64",
+    "OS_NAME": "Darwin",
+    "SOURCE": ".:git:d748fac9683a+"
+  },
+  "release_type": "ga",
+  "sha1": "f2af42b21d00badb9983083658e0c7c3304698ee",
+  "sha256": "dff842074a968c96ef12d5cd8fd39777868b18049cca67e65a89236e13115af7",
+  "sha512": "c9b999f04a0789c0326d1f82d0e7f4a9b66a12aa125244cf44982d1373ce261f4e552558af794fc51f365e0fc968a24e90828a70b02c45853b57d56c63e16888",
+  "size": 258222886,
+  "url": "https://builds.openlogic.com/downloadJDK/openlogic-openjdk/25.0.5.1+2/openlogic-openjdk-25.0.5.1+2-mac-x64.pkg",
+  "vendor": "openlogic",
+  "version": "25.0.5.1+2"
+}

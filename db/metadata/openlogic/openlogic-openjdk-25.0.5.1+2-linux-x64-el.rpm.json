@@ -1,0 +1,33 @@
+{
+  "architecture": "x86_64",
+  "distro": "openlogic",
+  "features": [ ],
+  "file_type": "rpm",
+  "filename": "openlogic-openjdk-25.0.5.1+2-linux-x64-el.rpm",
+  "image_type": "jdk",
+  "java_version": "25.0.5.1+2",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-02",
+  "md5": "0e566eeb89f3c984c506a7a561f8f0c8",
+  "os": "linux",
+  "release_info": {
+    "IMPLEMENTOR": "OpenLogic-OpenJDK",
+    "IMPLEMENTOR_VERSION": "OpenLogic-OpenJDK",
+    "JAVA_RUNTIME_VERSION": "25.0.5.1+2-adhoc.root.jdk25u",
+    "JAVA_VERSION": "25.0.5.1",
+    "JAVA_VERSION_DATE": "2026-11-17",
+    "LIBC": "gnu",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.jfr javafx.base jdk.unsupported javafx.graphics javafx.controls javafx.fxml javafx.media jdk.unsupported.desktop javafx.swing jdk.jsobject jdk.xml.dom javafx.web jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.cryptoki jdk.crypto.ec jdk.dynalink jdk.internal.ed jdk.editpad jdk.hotspot.agent jdk.httpserver jdk.incubator.vector jdk.internal.le jdk.internal.md jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jlink jdk.jpackage jdk.jshell jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.sctp jdk.security.auth jdk.security.jgss jfx.incubator.input jfx.incubator.richtext",
+    "OS_ARCH": "x86_64",
+    "OS_NAME": "Linux",
+    "SOURCE": ".:git:d748fac9683a+"
+  },
+  "release_type": "ga",
+  "sha1": "d95e636c6f320b193b10df8997fac221bb334fd4",
+  "sha256": "abb7f323675e761d37195ebba230977144ff32898557566e806a28703d2f9132",
+  "sha512": "094f216452c3b2b1ef6a82527fdf6da14c0bf2279be0c13ca0a7d97d2ceb6e763f7ac973d23a98c7f60a51f32ee361684698c46eac355852119b48bb5b5dddf0",
+  "size": 285906578,
+  "url": "https://builds.openlogic.com/downloadJDK/openlogic-openjdk/25.0.5.1+2/openlogic-openjdk-25.0.5.1+2-linux-x64-el.rpm",
+  "vendor": "openlogic",
+  "version": "25.0.5.1+2"
+}

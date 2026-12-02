@@ -1,0 +1,33 @@
+{
+  "architecture": "x86_64",
+  "distro": "openlogic",
+  "features": [ ],
+  "file_type": "zip",
+  "filename": "openlogic-openjdk-25.0.5.1+2-windows-x64.zip",
+  "image_type": "jdk",
+  "java_version": "25.0.5.1+2",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-02",
+  "md5": "f80fc1dd5affecd82e8e6767144328bf",
+  "os": "windows",
+  "release_info": {
+    "IMPLEMENTOR": "OpenLogic",
+    "IMPLEMENTOR_VERSION": "OpenLogic-OpenJDK",
+    "JAVA_RUNTIME_VERSION": "25.0.5.1+2-adhoc.Administrator.jdk25u",
+    "JAVA_VERSION": "25.0.5.1",
+    "JAVA_VERSION_DATE": "2026-11-17",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.jfr javafx.base jdk.unsupported javafx.graphics javafx.controls javafx.fxml javafx.media jdk.unsupported.desktop javafx.swing jdk.jsobject jdk.xml.dom javafx.web jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.cryptoki jdk.crypto.ec jdk.crypto.mscapi jdk.dynalink jdk.internal.ed jdk.editpad jdk.internal.vm.ci jdk.graal.compiler jdk.graal.compiler.management jdk.hotspot.agent jdk.httpserver jdk.incubator.vector jdk.internal.le jdk.internal.md jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jlink jdk.jpackage jdk.jshell jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.sctp jdk.security.auth jdk.security.jgss jfx.incubator.input jfx.incubator.richtext",
+    "OS_ARCH": "x86_64",
+    "OS_NAME": "Windows",
+    "SOURCE": ".:git:d748fac9683a"
+  },
+  "release_type": "ga",
+  "sha1": "9a40fe96c04c4e5073fe61f4330ad4bd57f400a4",
+  "sha256": "bb5da3c23fcd24aca19804b73d9ae850d5181f99d43c04cf926eb6020b2fc9c1",
+  "sha512": "687035423d195ab79ef848a4bbdeb5082cc506e8a2e766c9d2cba256ad7d600568c2778e3ba2358f6dba1a1a296f9064f4ddb0e6b55854663669a87dc4b508a1",
+  "size": 254188960,
+  "url": "https://builds.openlogic.com/downloadJDK/openlogic-openjdk/25.0.5.1+2/openlogic-openjdk-25.0.5.1+2-windows-x64.zip",
+  "vendor": "openlogic",
+  "version": "25.0.5.1+2"
+}

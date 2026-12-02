@@ -1,0 +1,33 @@
+{
+  "architecture": "x86_64",
+  "distro": "openlogic",
+  "features": [ ],
+  "file_type": "pkg",
+  "filename": "openlogic-openjdk-21.0.13.1+2-mac-x64.pkg",
+  "image_type": "jdk",
+  "java_version": "21.0.13.1+2",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-02",
+  "md5": "5f2be4d2376d5031965a7e3ce2418a20",
+  "os": "macosx",
+  "release_info": {
+    "IMPLEMENTOR": "OpenLogic",
+    "IMPLEMENTOR_VERSION": "OpenLogic-OpenJDK",
+    "JAVA_RUNTIME_VERSION": "21.0.13.1+2-adhoc.admin.jdk21u",
+    "JAVA_VERSION": "21.0.13.1",
+    "JAVA_VERSION_DATE": "2026-11-17",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.jfr javafx.base jdk.unsupported javafx.graphics javafx.controls javafx.fxml javafx.media jdk.unsupported.desktop javafx.swing jdk.jsobject jdk.xml.dom javafx.web jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.ec jdk.crypto.cryptoki jdk.dynalink jdk.internal.ed jdk.editpad jdk.hotspot.agent jdk.httpserver jdk.incubator.vector jdk.internal.le jdk.internal.vm.ci jdk.internal.vm.compiler jdk.internal.vm.compiler.management jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jlink jdk.jpackage jdk.jshell jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.random jdk.sctp jdk.security.auth jdk.security.jgss",
+    "OS_ARCH": "x86_64",
+    "OS_NAME": "Darwin",
+    "SOURCE": ".:git:7a7090bd432d+"
+  },
+  "release_type": "ga",
+  "sha1": "713ad68fcacb44456df12c102c15fd169f2edbbd",
+  "sha256": "4b79db2e9a0167c43bce12bea48de1765618d3ce68b184798edeee73aaa5eddb",
+  "sha512": "2a89825a80b22e07c9adaaf731a35f7252aba83f0a6661e8a1d59b2e732a0b6b94089954627691ab2c37d60c100672968a6936951f51d35f1f4e7c0e242454e0",
+  "size": 237291069,
+  "url": "https://builds.openlogic.com/downloadJDK/openlogic-openjdk/21.0.13.1+2/openlogic-openjdk-21.0.13.1+2-mac-x64.pkg",
+  "vendor": "openlogic",
+  "version": "21.0.13.1+2"
+}
