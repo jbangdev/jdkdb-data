@@ -1,0 +1,33 @@
+{
+  "architecture": "aarch64",
+  "distro": "zulu",
+  "features": [ ],
+  "file_type": "tar.gz",
+  "filename": "zulu28.0.61-beta-jdk28.0.0-beta.26-macosx_aarch64.tar.gz",
+  "image_type": "jdk",
+  "java_version": "28.0.0-beta.26",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-06",
+  "md5": "57276b5f1f23dde1872237f720599106",
+  "os": "macosx",
+  "release_info": {
+    "IMPLEMENTOR": "Azul Systems, Inc.",
+    "IMPLEMENTOR_VERSION": "Zulu28+61-CA",
+    "JAVA_RUNTIME_VERSION": "28-beta+26",
+    "JAVA_VERSION": "28",
+    "JAVA_VERSION_DATE": "2027-03-23",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.cryptoki jdk.crypto.ec jdk.dynalink jdk.internal.ed jdk.editpad jdk.hotspot.agent jdk.httpserver jdk.incubator.json jdk.incubator.vector jdk.internal.le jdk.internal.md jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jpackage jdk.jshell jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "aarch64",
+    "OS_NAME": "Darwin",
+    "SOURCE": ".:git:e998d4f6bc90"
+  },
+  "release_type": "ea",
+  "sha1": "22d4485430184e28a5692bfd2758c4b600c8dfe4",
+  "sha256": "bfd75b29ade4dbc7a97187dbf03a00dc504e1593cd6bf6c28e97dc31d9f89e02",
+  "sha512": "92adf25ad73a1e1bf7a89df0d8e54b8cecb6afdc17da6d20dcce63ba2369302cac6deca37166efe2ee0f6dbdc8d324373dc8c2fca3462c127388f5c46a08761a",
+  "size": 243817056,
+  "url": "https://static.azul.com/zulu/bin/zulu28.0.61-beta-jdk28.0.0-beta.26-macosx_aarch64.tar.gz",
+  "vendor": "azul",
+  "version": "28.0.61"
+}

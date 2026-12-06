@@ -1,0 +1,33 @@
+{
+  "architecture": "x86_64",
+  "distro": "zulu",
+  "features": [ ],
+  "file_type": "tar.gz",
+  "filename": "zulu28.0.61-beta-jdk28.0.0-beta.26-linux_x64.tar.gz",
+  "image_type": "jdk",
+  "java_version": "28.0.0-beta.26",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-06",
+  "md5": "9a0a6fca6d37a0a999ff5f4235685bd9",
+  "os": "linux",
+  "release_info": {
+    "IMPLEMENTOR": "Azul Systems, Inc.",
+    "IMPLEMENTOR_VERSION": "Zulu28+61-CA",
+    "JAVA_RUNTIME_VERSION": "28-beta+26",
+    "JAVA_VERSION": "28",
+    "JAVA_VERSION_DATE": "2027-03-23",
+    "LIBC": "gnu",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.cryptoki jdk.crypto.ec jdk.dynalink jdk.internal.ed jdk.editpad jdk.hotspot.agent jdk.httpserver jdk.incubator.json jdk.incubator.vector jdk.internal.le jdk.internal.md jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jpackage jdk.jshell jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "x86_64",
+    "OS_NAME": "Linux",
+    "SOURCE": ".:git:e998d4f6bc90"
+  },
+  "release_type": "ea",
+  "sha1": "a8a192f4b76085755e6ca39195d21dfc6d5644d1",
+  "sha256": "ab4a663a93d33a9f78e39abf3df54d8707dc0e2596f059171ec3e835e7129764",
+  "sha512": "08f47d2a1676c03bc52c4d05a223fdbdaf6786eda9de4529befb618629719fb5b179dbb8937ce5c8503259fa2fd5e369204a8b570a7374e302d95d2ea7a638e0",
+  "size": 251184509,
+  "url": "https://static.azul.com/zulu/bin/zulu28.0.61-beta-jdk28.0.0-beta.26-linux_x64.tar.gz",
+  "vendor": "azul",
+  "version": "28.0.61"
+}
