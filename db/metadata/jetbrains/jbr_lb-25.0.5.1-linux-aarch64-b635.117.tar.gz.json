@@ -1,0 +1,34 @@
+{
+  "architecture": "aarch64",
+  "distro": "jetbrains",
+  "features": [
+    "legacy"
+  ],
+  "file_type": "tar.gz",
+  "filename": "jbr_lb-25.0.5.1-linux-aarch64-b635.117.tar.gz",
+  "image_type": "jre",
+  "java_version": "25.0.5.1",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-07",
+  "md5": "f52f6167705df2d836fc68b6419bc09f",
+  "os": "linux",
+  "release_info": {
+    "IMPLEMENTOR": "JetBrains s.r.o.",
+    "IMPLEMENTOR_VERSION": "JBR-25.0.5.1+1-635.117-lb",
+    "JAVA_RUNTIME_VERSION": "25.0.5.1+1-b635.117",
+    "JAVA_VERSION": "25.0.5.1",
+    "LIBC": "gnu",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.cryptoki jdk.crypto.ec jdk.dynalink jdk.hotspot.agent jdk.httpserver jdk.internal.ed jdk.internal.le jdk.internal.md jdk.internal.vm.ci jdk.javadoc jdk.jcmd jdk.jdwp.agent jdk.jdi jdk.jfr jdk.localedata jdk.management jdk.management.agent jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "aarch64",
+    "OS_NAME": "Linux",
+    "SOURCE": ".:git:26c0a0fb0050+"
+  },
+  "release_type": "ga",
+  "sha1": "5c0718a97d9981f558e66f22474bd4344b79560a",
+  "sha256": "fc2a6676b2348446cbeb14038bd6cfb4ac53222b53332271272c4d24b0327b8f",
+  "sha512": "bb71be79c2d4424c9d85570f79b6846d998194e1b54e1d857905c5183ac9231bfcf273b60da2461a5f2ad799b4c086292d0fdda645c559256f1a2c38ac22154e",
+  "size": 102801894,
+  "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbr_lb-25.0.5.1-linux-aarch64-b635.117.tar.gz",
+  "vendor": "jetbrains",
+  "version": "25.0.5.1b635.117"
+}

@@ -1,0 +1,35 @@
+{
+  "architecture": "arm32-vfp-hflt",
+  "distro": "debian",
+  "features": [
+    "headless",
+    "hard-float"
+  ],
+  "file_type": "deb",
+  "filename": "openjdk-21-jre-headless_21.0.13.1+2-1~deb13u1_armhf.deb",
+  "image_type": "jre",
+  "java_version": "21.0.13.1+2",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-07",
+  "md5": "bc083da73e7c8da348a32b0ff74c2487",
+  "os": "linux",
+  "release_info": {
+    "IMPLEMENTOR": "Debian",
+    "JAVA_RUNTIME_VERSION": "21.0.13.1+2-1-deb13u1-Debian",
+    "JAVA_VERSION": "21.0.13.1",
+    "JAVA_VERSION_DATE": "2026-11-17",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.ec jdk.crypto.cryptoki jdk.dynalink jdk.internal.ed jdk.editpad jdk.hotspot.agent jdk.httpserver jdk.incubator.vector jdk.internal.le jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jpackage jdk.jshell jdk.jsobject jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.random jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "arm",
+    "OS_NAME": "Linux",
+    "SOURCE": ""
+  },
+  "release_type": "ga",
+  "sha1": "40e37ff9a6fa58a2f0c9b9edabd7405ca270af7a",
+  "sha256": "389ea089958ef5485f170e6a604dfbfa1f9e08104744b1f124a4205e0ff28d89",
+  "sha512": "ea4d08bbd5c8dd79bb685633c91953e05a87f52042e771ac39ae755b830c9b18c86ae93ff8d19edb75867647cfc8c73e64d7c8e38e9b327692803f3c3b4e59d6",
+  "size": 35799328,
+  "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre-headless_21.0.13.1+2-1~deb13u1_armhf.deb",
+  "vendor": "debian",
+  "version": "21.0.13.1+2-1~deb13u1"
+}

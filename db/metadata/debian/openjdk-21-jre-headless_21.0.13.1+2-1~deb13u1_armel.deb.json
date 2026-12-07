@@ -1,0 +1,35 @@
+{
+  "architecture": "arm32",
+  "distro": "debian",
+  "features": [
+    "headless",
+    "soft-float"
+  ],
+  "file_type": "deb",
+  "filename": "openjdk-21-jre-headless_21.0.13.1+2-1~deb13u1_armel.deb",
+  "image_type": "jre",
+  "java_version": "21.0.13.1+2",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-07",
+  "md5": "6fab60ca58bc2f262a8ce7425997db09",
+  "os": "linux",
+  "release_info": {
+    "IMPLEMENTOR": "Debian",
+    "JAVA_RUNTIME_VERSION": "21.0.13.1+2-1-deb13u1-Debian",
+    "JAVA_VERSION": "21.0.13.1",
+    "JAVA_VERSION_DATE": "2026-11-17",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.ec jdk.crypto.cryptoki jdk.dynalink jdk.internal.ed jdk.editpad jdk.httpserver jdk.incubator.vector jdk.internal.le jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jpackage jdk.jshell jdk.jsobject jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.random jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "arm",
+    "OS_NAME": "Linux",
+    "SOURCE": ""
+  },
+  "release_type": "ga",
+  "sha1": "15ef2ffd4a3ea2be38a7a8f096cc57353e4dd58e",
+  "sha256": "aaf36a01dd806df3324c420fd7e7da4160eee6417f065ed456691d9a97156b43",
+  "sha512": "8e5e284751e396d8980c04b3cdc2b818965c2606b7b8aec776659c96fe16cb971909f2241215e6012a6aa0d2a5acfe183eb7da9214eeb2442a293e59f350f578",
+  "size": 33074596,
+  "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre-headless_21.0.13.1+2-1~deb13u1_armel.deb",
+  "vendor": "debian",
+  "version": "21.0.13.1+2-1~deb13u1"
+}
