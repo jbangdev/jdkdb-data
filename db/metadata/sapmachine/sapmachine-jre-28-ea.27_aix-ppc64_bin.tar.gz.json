@@ -1,0 +1,33 @@
+{
+  "architecture": "ppc64",
+  "distro": "sapmachine",
+  "features": null,
+  "file_type": "tar.gz",
+  "filename": "sapmachine-jre-28-ea.27_aix-ppc64_bin.tar.gz",
+  "image_type": "jre",
+  "java_version": "28-ea.27",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-08",
+  "md5": "c13ce4b148f215bf958152ebbe1ceea5",
+  "os": "aix",
+  "release_info": {
+    "IMPLEMENTOR": "SAP SE",
+    "IMPLEMENTOR_VERSION": "SapMachine",
+    "JAVA_RUNTIME_VERSION": "28-ea+27",
+    "JAVA_VERSION": "28",
+    "JAVA_VERSION_DATE": "2027-03-23",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.crypto.cryptoki jdk.dynalink jdk.httpserver jdk.incubator.vector jdk.jcmd jdk.jdwp.agent jdk.jfr jdk.localedata jdk.management jdk.management.agent jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.sapext jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.xml.dom jdk.zipfs",
+    "OS_ARCH": "ppc64",
+    "OS_NAME": "AIX",
+    "SOURCE": ".:git:b9734f053061"
+  },
+  "release_type": "ea",
+  "sha1": "a10551c2f87a2aa0feb32bc79d0dd47b63965c6f",
+  "sha256": "44a053bc9c022879d7d6a3db31a431aa1739161d7ac10049a2a0d1cb2357ef19",
+  "sha512": "94f5d9457fe2aebd390d58ae09b6e9f6758679d9d7a8d73eb22a6369ba2ecc3be446c797442cfbe2776449e0b3d5a13867c005fcf5663ddd158d0e83f8743725",
+  "size": 44091760,
+  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B27/sapmachine-jre-28-ea.27_aix-ppc64_bin.tar.gz",
+  "vendor": "sap",
+  "version": "28-ea.27"
+}

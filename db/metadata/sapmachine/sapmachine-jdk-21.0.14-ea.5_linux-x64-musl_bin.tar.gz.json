@@ -1,0 +1,35 @@
+{
+  "architecture": "x86_64",
+  "distro": "sapmachine",
+  "features": [
+    "musl"
+  ],
+  "file_type": "tar.gz",
+  "filename": "sapmachine-jdk-21.0.14-ea.5_linux-x64-musl_bin.tar.gz",
+  "image_type": "jdk",
+  "java_version": "21.0.14-ea.5",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-08",
+  "md5": "086d4ecd37c838fb04e037d968e290fc",
+  "os": "linux",
+  "release_info": {
+    "IMPLEMENTOR": "SAP SE",
+    "IMPLEMENTOR_VERSION": "SapMachine",
+    "JAVA_RUNTIME_VERSION": "21.0.14-ea+5",
+    "JAVA_VERSION": "21.0.14",
+    "JAVA_VERSION_DATE": "2027-01-19",
+    "LIBC": "musl",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.ec jdk.crypto.cryptoki jdk.dynalink jdk.internal.ed jdk.editpad jdk.hotspot.agent jdk.httpserver jdk.incubator.vector jdk.internal.le jdk.internal.vm.ci jdk.internal.vm.compiler jdk.internal.vm.compiler.management jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jpackage jdk.jshell jdk.jsobject jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.random jdk.sapext jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "x86_64",
+    "OS_NAME": "Linux",
+    "SOURCE": ".:git:80512529eff4"
+  },
+  "release_type": "ea",
+  "sha1": "977b83d91f876efc3571f86bdda933c53cd4eec8",
+  "sha256": "24cb8c7e6310aa4d33b9118400aba2418eef3c1fb9e880a49638ca9dca456838",
+  "sha512": "e6e4112c0f34873e3999f24d56668861ec7ccd603a503db312cb8e0269f4736b1e02b0c5a471160aabd7eb630b55caf7fce81e792dc746cbf1e943ebd26cea50",
+  "size": 211173474,
+  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_linux-x64-musl_bin.tar.gz",
+  "vendor": "sap",
+  "version": "21.0.14-ea.5"
+}

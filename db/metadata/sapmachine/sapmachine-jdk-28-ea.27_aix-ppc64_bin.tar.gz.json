@@ -1,0 +1,33 @@
+{
+  "architecture": "ppc64",
+  "distro": "sapmachine",
+  "features": null,
+  "file_type": "tar.gz",
+  "filename": "sapmachine-jdk-28-ea.27_aix-ppc64_bin.tar.gz",
+  "image_type": "jdk",
+  "java_version": "28-ea.27",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-08",
+  "md5": "284e6738c4f9e81433b37c29d840f305",
+  "os": "aix",
+  "release_info": {
+    "IMPLEMENTOR": "SAP SE",
+    "IMPLEMENTOR_VERSION": "SapMachine",
+    "JAVA_RUNTIME_VERSION": "28-ea+27",
+    "JAVA_VERSION": "28",
+    "JAVA_VERSION_DATE": "2027-03-23",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.cryptoki jdk.crypto.ec jdk.dynalink jdk.internal.ed jdk.editpad jdk.httpserver jdk.incubator.json jdk.incubator.vector jdk.internal.le jdk.internal.md jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jshell jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.sapext jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "ppc64",
+    "OS_NAME": "AIX",
+    "SOURCE": ".:git:b9734f053061"
+  },
+  "release_type": "ea",
+  "sha1": "9dced546f1d8c8b94b7644883ead2d8dadee3b98",
+  "sha256": "ff53e51b577e9016ca640f1cac8edb3341a5bf1c4e9b92bd0c1292df3538fa08",
+  "sha512": "088aca24bbc1d973c3810226a05a042330dad7e7881e9a0db2739e87fcb0c0e14f82f91030f79530f259890d41332c1d7e9ffe347f3087ff51a1c00267e94610",
+  "size": 117182518,
+  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B27/sapmachine-jdk-28-ea.27_aix-ppc64_bin.tar.gz",
+  "vendor": "sap",
+  "version": "28-ea.27"
+}

@@ -1,0 +1,33 @@
+{
+  "architecture": "aarch64",
+  "distro": "sapmachine",
+  "features": null,
+  "file_type": "tar.gz",
+  "filename": "sapmachine-jre-21.0.14-ea.5_linux-aarch64_bin.tar.gz",
+  "image_type": "jre",
+  "java_version": "21.0.14-ea.5",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-08",
+  "md5": "8002c0038f9cb392c17d8f3fba81ff30",
+  "os": "linux",
+  "release_info": {
+    "IMPLEMENTOR": "SAP SE",
+    "IMPLEMENTOR_VERSION": "SapMachine",
+    "JAVA_RUNTIME_VERSION": "21.0.14-ea+5",
+    "JAVA_VERSION": "21.0.14",
+    "JAVA_VERSION_DATE": "2027-01-19",
+    "LIBC": "gnu",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.crypto.ec jdk.crypto.cryptoki jdk.dynalink jdk.httpserver jdk.incubator.vector jdk.internal.vm.ci jdk.internal.vm.compiler jdk.internal.vm.compiler.management jdk.jcmd jdk.jdwp.agent jdk.jfr jdk.jsobject jdk.localedata jdk.management jdk.management.agent jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.sapext jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.xml.dom jdk.zipfs",
+    "OS_ARCH": "aarch64",
+    "OS_NAME": "Linux",
+    "SOURCE": ".:git:80512529eff4"
+  },
+  "release_type": "ea",
+  "sha1": "e6d2b0797e656998de5ddf64d2e1ba92d800dcaa",
+  "sha256": "1fc623214e2c9c3402b91cc59315cfd51d131f043d6efe33b15c35393f3e60b0",
+  "sha512": "cc7ca62d412c018a8ec1e280f2a56a44530023a02d09d07be4adeee62c224b3edb73ba00f04f772818ff4d0613f0d9666344a38cb95b80086d157e38083d3c00",
+  "size": 54556283,
+  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_linux-aarch64_bin.tar.gz",
+  "vendor": "sap",
+  "version": "21.0.14-ea.5"
+}

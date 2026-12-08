@@ -1,0 +1,33 @@
+{
+  "architecture": "x86_64",
+  "distro": "sapmachine",
+  "features": null,
+  "file_type": "tar.gz",
+  "filename": "sapmachine-jdk-21.0.14-ea.5_macos-x64_bin.tar.gz",
+  "image_type": "jdk",
+  "java_version": "21.0.14-ea.5",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-08",
+  "md5": "5dc9adf1ccaad88288d2c3b6df761950",
+  "os": "macosx",
+  "release_info": {
+    "IMPLEMENTOR": "SAP SE",
+    "IMPLEMENTOR_VERSION": "SapMachine",
+    "JAVA_RUNTIME_VERSION": "21.0.14-ea+5",
+    "JAVA_VERSION": "21.0.14",
+    "JAVA_VERSION_DATE": "2027-01-19",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.ec jdk.crypto.cryptoki jdk.dynalink jdk.internal.ed jdk.editpad jdk.hotspot.agent jdk.httpserver jdk.incubator.vector jdk.internal.le jdk.internal.vm.ci jdk.internal.vm.compiler jdk.internal.vm.compiler.management jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jpackage jdk.jshell jdk.jsobject jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.random jdk.sapext jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "x86_64",
+    "OS_NAME": "Darwin",
+    "SOURCE": ".:git:80512529eff4"
+  },
+  "release_type": "ea",
+  "sha1": "4d433cf6095907fb66901856fd2a3a0886e29d04",
+  "sha256": "f53d7f96994cd0d7385d308d3c792083843c2a3fd27ff8dd7a14821df54e1e40",
+  "sha512": "c3ad9436eb2ef68f28dd67cfec0ac4598643f20bb501e43bc76327c4267d65099ed9b107bfa40c52e860462957e622e99ca4a9cd60213aa1845ef7d0c19211f6",
+  "size": 204187443,
+  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jdk-21.0.14-ea.5_macos-x64_bin.tar.gz",
+  "vendor": "sap",
+  "version": "21.0.14-ea.5"
+}

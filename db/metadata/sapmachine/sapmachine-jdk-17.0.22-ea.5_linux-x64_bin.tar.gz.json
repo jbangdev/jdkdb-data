@@ -1,0 +1,33 @@
+{
+  "architecture": "x86_64",
+  "distro": "sapmachine",
+  "features": null,
+  "file_type": "tar.gz",
+  "filename": "sapmachine-jdk-17.0.22-ea.5_linux-x64_bin.tar.gz",
+  "image_type": "jdk",
+  "java_version": "17.0.22-ea.5",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-08",
+  "md5": "1bbdf990d459de11899734f9a76bdace",
+  "os": "linux",
+  "release_info": {
+    "IMPLEMENTOR": "SAP SE",
+    "IMPLEMENTOR_VERSION": "SapMachine",
+    "JAVA_RUNTIME_VERSION": "17.0.22-ea+5",
+    "JAVA_VERSION": "17.0.22",
+    "JAVA_VERSION_DATE": "2027-01-19",
+    "LIBC": "gnu",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.compiler jdk.crypto.ec jdk.crypto.cryptoki jdk.dynalink jdk.internal.ed jdk.editpad jdk.hotspot.agent jdk.httpserver jdk.incubator.foreign jdk.incubator.vector jdk.internal.le jdk.internal.opt jdk.internal.vm.ci jdk.internal.vm.compiler jdk.internal.vm.compiler.management jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jpackage jdk.jshell jdk.jsobject jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.random jdk.sapext jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom jdk.zipfs",
+    "OS_ARCH": "x86_64",
+    "OS_NAME": "Linux",
+    "SOURCE": ".:git:d0f37198ce41"
+  },
+  "release_type": "ea",
+  "sha1": "106ee02ac1286b6c97e8b4259b2dc8d0b64d4534",
+  "sha256": "ec3a09c4cfb876629c3621fa7f95e2a698b5b43bed6c2b8b5e00d75a1c50ea18",
+  "sha512": "0fa416564162ed0d5214fb335ec53cd7271e59de5195a80428bc145127be00a41881913ae454c6998a01bb736b85f65c5cc1d1683732b01c13a508f76f626c50",
+  "size": 196789304,
+  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B5/sapmachine-jdk-17.0.22-ea.5_linux-x64_bin.tar.gz",
+  "vendor": "sap",
+  "version": "17.0.22-ea.5"
+}

@@ -1,0 +1,33 @@
+{
+  "architecture": "ppc64",
+  "distro": "sapmachine",
+  "features": null,
+  "file_type": "tar.gz",
+  "filename": "sapmachine-jre-25.0.6-ea.5_aix-ppc64_bin.tar.gz",
+  "image_type": "jre",
+  "java_version": "25.0.6-ea.5",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-08",
+  "md5": "86c45197b2e1901331e720027a87f971",
+  "os": "aix",
+  "release_info": {
+    "IMPLEMENTOR": "SAP SE",
+    "IMPLEMENTOR_VERSION": "SapMachine",
+    "JAVA_RUNTIME_VERSION": "25.0.6-ea+5",
+    "JAVA_VERSION": "25.0.6",
+    "JAVA_VERSION_DATE": "2027-01-19",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.crypto.cryptoki jdk.dynalink jdk.httpserver jdk.incubator.vector jdk.jcmd jdk.jdwp.agent jdk.jfr jdk.jsobject jdk.localedata jdk.management jdk.management.agent jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.sapext jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.xml.dom jdk.zipfs",
+    "OS_ARCH": "ppc64",
+    "OS_NAME": "AIX",
+    "SOURCE": ".:git:77aceab4fd36"
+  },
+  "release_type": "ea",
+  "sha1": "440db32464fb92c151afa2f18a97761bf95cf8ee",
+  "sha256": "7778bd04f5062a524492cf211403ae2992dcade03988ff348abae4259a816007",
+  "sha512": "adf17ee11a705219ca9e6e1080afa4b1182db7d2b6e3ab4feb339af105040d8a38d70ffc2a9cc2d7c1559c04d705dcb299dfc2bacd0c423abdc6ab1f5a44c131",
+  "size": 42490615,
+  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jre-25.0.6-ea.5_aix-ppc64_bin.tar.gz",
+  "vendor": "sap",
+  "version": "25.0.6-ea.5"
+}
