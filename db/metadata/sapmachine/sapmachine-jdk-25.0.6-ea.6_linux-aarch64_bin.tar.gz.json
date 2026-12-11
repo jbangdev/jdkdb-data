@@ -1,0 +1,33 @@
+{
+  "architecture": "aarch64",
+  "distro": "sapmachine",
+  "features": null,
+  "file_type": "tar.gz",
+  "filename": "sapmachine-jdk-25.0.6-ea.6_linux-aarch64_bin.tar.gz",
+  "image_type": "jdk",
+  "java_version": "25.0.6-ea.6",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-11",
+  "md5": "be25ac8b476d234ca55c45ee73d5a06f",
+  "os": "linux",
+  "release_info": {
+    "IMPLEMENTOR": "SAP SE",
+    "IMPLEMENTOR_VERSION": "SapMachine",
+    "JAVA_RUNTIME_VERSION": "25.0.6-ea+6",
+    "JAVA_VERSION": "25.0.6",
+    "JAVA_VERSION_DATE": "2027-01-19",
+    "LIBC": "gnu",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.cryptoki jdk.crypto.ec jdk.dynalink jdk.internal.ed jdk.editpad jdk.internal.vm.ci jdk.graal.compiler jdk.graal.compiler.management jdk.hotspot.agent jdk.httpserver jdk.incubator.vector jdk.internal.le jdk.internal.md jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jpackage jdk.jshell jdk.jsobject jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.sapext jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "aarch64",
+    "OS_NAME": "Linux",
+    "SOURCE": ".:git:c86ae6568dd6"
+  },
+  "release_type": "ea",
+  "sha1": "b2282d7c0f345a99de27f70cce533727b6c64709",
+  "sha256": "f5cf9a341676a87e6d3144f65727d94264d9445961d64e4e08918fe98f16f3b0",
+  "sha512": "aa2352dd90fd22fc71979fb3254c1ee9836d4d1c47df91bce8ec40819b6ac6d29eb3d9a6c0d85cc42f3f73ea4884df096f152cabecb0c304f0c099362d901490",
+  "size": 129071467,
+  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B6/sapmachine-jdk-25.0.6-ea.6_linux-aarch64_bin.tar.gz",
+  "vendor": "sap",
+  "version": "25.0.6-ea.6"
+}

@@ -1,0 +1,33 @@
+{
+  "architecture": "aarch64",
+  "distro": "sapmachine",
+  "features": null,
+  "file_type": "tar.gz",
+  "filename": "sapmachine-jdk-29-ea.1_macos-aarch64_bin.tar.gz",
+  "image_type": "jdk",
+  "java_version": "29-ea.1",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-11",
+  "md5": "d5a85bb0f26129321c3edb2020e5d398",
+  "os": "macosx",
+  "release_info": {
+    "IMPLEMENTOR": "SAP SE",
+    "IMPLEMENTOR_VERSION": "SapMachine",
+    "JAVA_RUNTIME_VERSION": "29-ea+1",
+    "JAVA_VERSION": "29",
+    "JAVA_VERSION_DATE": "2027-09-14",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.cryptoki jdk.crypto.ec jdk.dynalink jdk.internal.ed jdk.editpad jdk.hotspot.agent jdk.httpserver jdk.incubator.json jdk.incubator.vector jdk.internal.le jdk.internal.md jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jpackage jdk.jshell jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.sapext jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "aarch64",
+    "OS_NAME": "Darwin",
+    "SOURCE": ".:git:97d7d6edad05"
+  },
+  "release_type": "ea",
+  "sha1": "2a3b51e662c0fe421b51c54dd3ce9236f2041970",
+  "sha256": "a69088bdf3e59c9cea6210d5819a9b06b71bd6bc3b41cfc50074f0899278162e",
+  "sha512": "e2165bd734886cb893e4086acd59081d52fdb9849854b1cc35cb8557c3cf565a3d43d7998da63af819103c9c0e49ffda158b0c93a66c53ae990a7ac4cff12954",
+  "size": 125279456,
+  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B1/sapmachine-jdk-29-ea.1_macos-aarch64_bin.tar.gz",
+  "vendor": "sap",
+  "version": "29-ea.1"
+}
