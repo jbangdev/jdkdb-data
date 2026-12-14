@@ -1,0 +1,36 @@
+{
+  "architecture": "aarch64",
+  "distro": "jetbrains",
+  "features": [
+    "jcef"
+  ],
+  "file_type": "zip",
+  "filename": "jbr_jcef-21.0.13.1-windows-aarch64-b1163.136.zip",
+  "image_type": "jre",
+  "java_version": "21.0.13.1",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-14",
+  "md5": "c1e6e4cadb99ce76964634b25e9c3513",
+  "os": "windows",
+  "release_info": {
+    "IMPLEMENTOR": "JetBrains s.r.o.",
+    "IMPLEMENTOR_VERSION": "JBR-21.0.13.1+1-1163.136-jcef",
+    "JAVA_RUNTIME_VERSION": "21.0.13.1+1-b1163.136",
+    "JAVA_VERSION": "21.0.13.1",
+    "JCEF_COMMIT_HASH": "e397b569415d3c67b114495985454e5201955573",
+    "JCEF_VERSION": "137.0.17.1107+ge397b56",
+    "LIBC": "default",
+    "MODULES": "java.base java.datatransfer java.xml java.prefs java.desktop gluegen.rt java.compiler java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jogl.all jcef jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.ec jdk.crypto.cryptoki jdk.crypto.mscapi jdk.dynalink jdk.hotspot.agent jdk.httpserver jdk.internal.ed jdk.internal.le jdk.internal.vm.ci jdk.javadoc jdk.jcmd jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jsobject jdk.localedata jdk.management jdk.management.agent jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "aarch64",
+    "OS_NAME": "Windows",
+    "SOURCE": ".:git:e58b6d44c227+ jcef_git:git:4a605f44671a"
+  },
+  "release_type": "ga",
+  "sha1": "3ccb84eb57fda75aa814ee49115c78f87ddda62b",
+  "sha256": "1ff17297e21487b55d6a6b9fcfac91a42a94973b54bf4957b649778e4a55da13",
+  "sha512": "74b7f39d7fdc0be302e9d21a757b830c852568d8e7f8d77812fb2bd076c3f0174042b799388086c605c99720b26f76a68858619c95be2199fa57accf0cfe0c57",
+  "size": 231624843,
+  "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-21.0.13.1-windows-aarch64-b1163.136.zip",
+  "vendor": "jetbrains",
+  "version": "21.0.13.1b1163.136"
+}

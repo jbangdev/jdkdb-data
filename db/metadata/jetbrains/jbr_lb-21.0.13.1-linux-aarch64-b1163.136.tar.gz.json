@@ -1,0 +1,34 @@
+{
+  "architecture": "aarch64",
+  "distro": "jetbrains",
+  "features": [
+    "legacy"
+  ],
+  "file_type": "tar.gz",
+  "filename": "jbr_lb-21.0.13.1-linux-aarch64-b1163.136.tar.gz",
+  "image_type": "jre",
+  "java_version": "21.0.13.1",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-14",
+  "md5": "cf570ca8f24a471e23fa3aebd087a861",
+  "os": "linux",
+  "release_info": {
+    "IMPLEMENTOR": "JetBrains s.r.o.",
+    "IMPLEMENTOR_VERSION": "JBR-21.0.13.1+9-1163.136-lb",
+    "JAVA_RUNTIME_VERSION": "21.0.13.1+9-b1163.136",
+    "JAVA_VERSION": "21.0.13.1",
+    "LIBC": "gnu",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.ec jdk.crypto.cryptoki jdk.dynalink jdk.hotspot.agent jdk.httpserver jdk.internal.ed jdk.internal.le jdk.internal.vm.ci jdk.javadoc jdk.jcmd jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jsobject jdk.localedata jdk.management jdk.management.agent jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "aarch64",
+    "OS_NAME": "Linux",
+    "SOURCE": ".:git:e58b6d44c227+"
+  },
+  "release_type": "ga",
+  "sha1": "0757b2b4f3b2663ddef5fcf708897dc882864f12",
+  "sha256": "13b5567f454fd6d3a9b1d8cac13c4353234555b3ee09b50caaa3b9026549c00e",
+  "sha512": "921a8070c18d9a101dd8f1b4bc150374d2d7ea2f4c726ad90e8f7d74102198b2ebb919c94431459a63eabb124270efd415945923cfbcfe89e2e540393778cfc9",
+  "size": 98237317,
+  "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbr_lb-21.0.13.1-linux-aarch64-b1163.136.tar.gz",
+  "vendor": "jetbrains",
+  "version": "21.0.13.1b1163.136"
+}

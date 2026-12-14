@@ -1,0 +1,36 @@
+{
+  "architecture": "aarch64",
+  "distro": "jetbrains",
+  "features": [
+    "jcef"
+  ],
+  "file_type": "tar.gz",
+  "filename": "jbr_jcef-21.0.13.1-osx-aarch64-b1163.136.tar.gz",
+  "image_type": "jre",
+  "java_version": "21.0.13.1",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-14",
+  "md5": "b6fd95dbed1216a7faba8d1279e97169",
+  "os": "macosx",
+  "release_info": {
+    "IMPLEMENTOR": "JetBrains s.r.o.",
+    "IMPLEMENTOR_VERSION": "JBR-21.0.13.1+9-1163.136-jcef",
+    "JAVA_RUNTIME_VERSION": "21.0.13.1+9-b1163.136",
+    "JAVA_VERSION": "21.0.13.1",
+    "JCEF_COMMIT_HASH": "e397b569415d3c67b114495985454e5201955573",
+    "JCEF_VERSION": "137.0.17.1107+ge397b56",
+    "LIBC": "default",
+    "MODULES": "java.base java.datatransfer java.xml java.prefs java.desktop gluegen.rt java.compiler java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jogl.all jcef jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.ec jdk.crypto.cryptoki jdk.dynalink jdk.hotspot.agent jdk.httpserver jdk.internal.ed jdk.internal.le jdk.internal.vm.ci jdk.javadoc jdk.jcmd jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jsobject jdk.localedata jdk.management jdk.management.agent jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "aarch64",
+    "OS_NAME": "Darwin",
+    "SOURCE": ".:git:e58b6d44c227+ jcef_git:git:4a605f44671a"
+  },
+  "release_type": "ga",
+  "sha1": "e18bcb2a1c9bdfb9fa13e109d5f4190efda1651d",
+  "sha256": "276a89f588c958f23507af757c79620d0b6ea3e094ba1736ef0f7a354f8917ee",
+  "sha512": "f91c4112be74eac3e7c7b52967106525e7ef20cc0799159026c7f8c8a49ff688e4a01345f5c957cf186c185efcdfb78fd730dc00e8098c06e4db0b9e5d64420d",
+  "size": 228219554,
+  "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-21.0.13.1-osx-aarch64-b1163.136.tar.gz",
+  "vendor": "jetbrains",
+  "version": "21.0.13.1b1163.136"
+}

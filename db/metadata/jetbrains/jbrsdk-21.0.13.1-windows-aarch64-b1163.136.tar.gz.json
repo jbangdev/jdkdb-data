@@ -1,0 +1,32 @@
+{
+  "architecture": "aarch64",
+  "distro": "jetbrains",
+  "features": [ ],
+  "file_type": "tar.gz",
+  "filename": "jbrsdk-21.0.13.1-windows-aarch64-b1163.136.tar.gz",
+  "image_type": "jdk",
+  "java_version": "21.0.13.1",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-14",
+  "md5": "4ad51ed859e5345c9b6c466080cf0f13",
+  "os": "windows",
+  "release_info": {
+    "IMPLEMENTOR": "JetBrains s.r.o.",
+    "IMPLEMENTOR_VERSION": "JBRSDK-21.0.13.1+1-1163.136-nomod",
+    "JAVA_RUNTIME_VERSION": "21.0.13.1+1-b1163.136",
+    "JAVA_VERSION": "21.0.13.1",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.ec jdk.crypto.cryptoki jdk.crypto.mscapi jdk.dynalink jdk.internal.ed jdk.editpad jdk.hotspot.agent jdk.httpserver jdk.incubator.vector jdk.internal.le jdk.internal.vm.ci jdk.internal.vm.compiler jdk.internal.vm.compiler.management jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jpackage jdk.jshell jdk.jsobject jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.random jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "aarch64",
+    "OS_NAME": "Windows",
+    "SOURCE": ".:git:e58b6d44c227+"
+  },
+  "release_type": "ga",
+  "sha1": "a4c615d84d33672253fdc22528545b3ff41d1a41",
+  "sha256": "6146762cbdb2b3fc568d63334875a7859d499444f8288b4c4662ae77e44425aa",
+  "sha512": "63418d399c698266f19c336591f6314456b09098c83ab6ef19b499e50eac77d7c497017cd5b7c67768c78bd6246bfed4a68d8fbb89dc21d6c9ca17852a4095b0",
+  "size": 259559391,
+  "url": "https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk-21.0.13.1-windows-aarch64-b1163.136.tar.gz",
+  "vendor": "jetbrains",
+  "version": "21.0.13.1b1163.136"
+}
