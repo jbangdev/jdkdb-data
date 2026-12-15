@@ -1,0 +1,33 @@
+{
+  "architecture": "ppc64",
+  "distro": "sapmachine",
+  "features": null,
+  "file_type": "tar.gz",
+  "filename": "sapmachine-jdk-29-ea.2_aix-ppc64_bin.tar.gz",
+  "image_type": "jdk",
+  "java_version": "29-ea.2",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-15",
+  "md5": "b874552e65ae99e17d4010a080ebadcd",
+  "os": "aix",
+  "release_info": {
+    "IMPLEMENTOR": "SAP SE",
+    "IMPLEMENTOR_VERSION": "SapMachine",
+    "JAVA_RUNTIME_VERSION": "29-ea+2",
+    "JAVA_VERSION": "29",
+    "JAVA_VERSION_DATE": "2027-09-14",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.cryptoki jdk.crypto.ec jdk.dynalink jdk.internal.ed jdk.editpad jdk.httpserver jdk.incubator.json jdk.incubator.vector jdk.internal.le jdk.internal.md jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jshell jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.sapext jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "ppc64",
+    "OS_NAME": "AIX",
+    "SOURCE": ".:git:b4cbdbceee14"
+  },
+  "release_type": "ea",
+  "sha1": "43f7bd5f927885e9a734598c25f88f4a4f4e6f22",
+  "sha256": "9f024f716e58ddd7e276aa43cd038d041f5974a7984fe692a6d15b5234139bf8",
+  "sha512": "c0d79c2cd282f372648af45ca186e02425071889f7ae7025b3dff53e5802902e006d8e1a8296e0e2d73ec3056ff77ffc40e886771e2b360904f24143a162b2b6",
+  "size": 117226958,
+  "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-29%2B2/sapmachine-jdk-29-ea.2_aix-ppc64_bin.tar.gz",
+  "vendor": "sap",
+  "version": "29-ea.2"
+}
