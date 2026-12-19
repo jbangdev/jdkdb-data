@@ -1,0 +1,34 @@
+{
+  "architecture": "s390x",
+  "distro": "debian",
+  "features": [
+    "headless"
+  ],
+  "file_type": "deb",
+  "filename": "openjdk-21-jre-headless_21.0.14~5ea-1_s390x.deb",
+  "image_type": "jre",
+  "java_version": "21.0.14",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-19",
+  "md5": "bc123b3e5057d3dbf30b68d5950ba926",
+  "os": "linux",
+  "release_info": {
+    "IMPLEMENTOR": "Debian",
+    "JAVA_RUNTIME_VERSION": "21.0.14-ea+5-1-Debian",
+    "JAVA_VERSION": "21.0.14",
+    "JAVA_VERSION_DATE": "2027-01-19",
+    "LIBC": "gnu",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.ec jdk.crypto.cryptoki jdk.dynalink jdk.internal.ed jdk.editpad jdk.httpserver jdk.incubator.vector jdk.internal.le jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jpackage jdk.jshell jdk.jsobject jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.random jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "s390x",
+    "OS_NAME": "Linux",
+    "SOURCE": ""
+  },
+  "release_type": "ga",
+  "sha1": "163f5334d55b8b19ee0a7b75f8d600d8f3fe188e",
+  "sha256": "72db269572f5588bb40800e79b2bc42f6906228f6fc704b16c13ebb8636e82b9",
+  "sha512": "2c4ec81632a8c96a6c2d048eb983a610e5e7de3d40650e313f459cb11d33443ef48d1322968072ae53a48f00a3f385073bed2b6b0dd46e88b489a62e0fe5c8c3",
+  "size": 39224776,
+  "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre-headless_21.0.14~5ea-1_s390x.deb",
+  "vendor": "debian",
+  "version": "21.0.14~5ea-1"
+}

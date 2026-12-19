@@ -1,0 +1,35 @@
+{
+  "architecture": "arm32-vfp-hflt",
+  "distro": "debian",
+  "features": [
+    "headless",
+    "hard-float"
+  ],
+  "file_type": "deb",
+  "filename": "openjdk-21-jre-headless_21.0.14~5ea-1_armhf.deb",
+  "image_type": "jre",
+  "java_version": "21.0.14",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-19",
+  "md5": "0738ada9bb621ee0a6c0b69dbf04b8fc",
+  "os": "linux",
+  "release_info": {
+    "IMPLEMENTOR": "Debian",
+    "JAVA_RUNTIME_VERSION": "21.0.14-ea+5-1-Debian",
+    "JAVA_VERSION": "21.0.14",
+    "JAVA_VERSION_DATE": "2027-01-19",
+    "LIBC": "default",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.internal.opt jdk.zipfs jdk.compiler jdk.crypto.ec jdk.crypto.cryptoki jdk.dynalink jdk.internal.ed jdk.editpad jdk.hotspot.agent jdk.httpserver jdk.incubator.vector jdk.internal.le jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jpackage jdk.jshell jdk.jsobject jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.random jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom",
+    "OS_ARCH": "arm",
+    "OS_NAME": "Linux",
+    "SOURCE": ""
+  },
+  "release_type": "ga",
+  "sha1": "350e87c04b09e2df112b45fd3b663a750c2a75a4",
+  "sha256": "64cb7e42f02c53d50a02cd8ff0ea70e01351e0983804919310bc2a601981f911",
+  "sha512": "2293b4ead46e9fe7fc57fade5fedfc86243b501151193f5eda05214c5585e8861801e0be4c9d4cfc329a06d98cc19b0c666a4cf28f86ae85a10d3c796fa3ab55",
+  "size": 35974296,
+  "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre-headless_21.0.14~5ea-1_armhf.deb",
+  "vendor": "debian",
+  "version": "21.0.14~5ea-1"
+}

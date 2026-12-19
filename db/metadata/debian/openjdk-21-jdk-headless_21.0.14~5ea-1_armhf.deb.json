@@ -1,0 +1,25 @@
+{
+  "architecture": "arm32-vfp-hflt",
+  "distro": "debian",
+  "features": [
+    "headless",
+    "hard-float"
+  ],
+  "file_type": "deb",
+  "filename": "openjdk-21-jdk-headless_21.0.14~5ea-1_armhf.deb",
+  "image_type": "jdk",
+  "java_version": "21.0.14",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-19",
+  "md5": "3fbcfb504d5132af63d7ca23ced4d7ea",
+  "os": "linux",
+  "release_info": { },
+  "release_type": "ga",
+  "sha1": "340d4601cd3be45a5f80fcbaa204548d737c3cae",
+  "sha256": "bfd8f6378c4d8765971fe0c7fa35b362088514b9aa2f38bc917160ecdebc1b80",
+  "sha512": "79a1bdc207f6b5dced9c13334e21c37bb6e754d115e8eb75f0afaadcdc703d2b63567920f33d8f51b4e674b37467b20952bd6aea022721c0c7ba44cd846ea619",
+  "size": 78905048,
+  "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jdk-headless_21.0.14~5ea-1_armhf.deb",
+  "vendor": "debian",
+  "version": "21.0.14~5ea-1"
+}

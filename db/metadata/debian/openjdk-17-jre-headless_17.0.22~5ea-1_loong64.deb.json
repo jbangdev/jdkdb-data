@@ -1,0 +1,34 @@
+{
+  "architecture": "loong64",
+  "distro": "debian",
+  "features": [
+    "headless"
+  ],
+  "file_type": "deb",
+  "filename": "openjdk-17-jre-headless_17.0.22~5ea-1_loong64.deb",
+  "image_type": "jre",
+  "java_version": "17.0.22",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-19",
+  "md5": "8fe6d1e2d55aebf826604d7bf6bfd3cb",
+  "os": "linux",
+  "release_info": {
+    "IMPLEMENTOR": "Debian",
+    "JAVA_RUNTIME_VERSION": "17.0.22-ea+5-1-Debian",
+    "JAVA_VERSION": "17.0.22",
+    "JAVA_VERSION_DATE": "2027-01-19",
+    "LIBC": "gnu",
+    "MODULES": "java.base java.compiler java.datatransfer java.xml java.prefs java.desktop java.instrument java.logging java.management java.security.sasl java.naming java.rmi java.management.rmi java.net.http java.scripting java.security.jgss java.transaction.xa java.sql java.sql.rowset java.xml.crypto java.se java.smartcardio jdk.accessibility jdk.internal.jvmstat jdk.attach jdk.charsets jdk.compiler jdk.crypto.ec jdk.crypto.cryptoki jdk.dynalink jdk.internal.ed jdk.editpad jdk.httpserver jdk.incubator.foreign jdk.incubator.vector jdk.internal.le jdk.internal.opt jdk.jartool jdk.javadoc jdk.jcmd jdk.management jdk.management.agent jdk.jconsole jdk.jdeps jdk.jdwp.agent jdk.jdi jdk.jfr jdk.jlink jdk.jpackage jdk.jshell jdk.jsobject jdk.jstatd jdk.localedata jdk.management.jfr jdk.naming.dns jdk.naming.rmi jdk.net jdk.nio.mapmode jdk.random jdk.sctp jdk.security.auth jdk.security.jgss jdk.unsupported jdk.unsupported.desktop jdk.xml.dom jdk.zipfs",
+    "OS_ARCH": "loongarch64",
+    "OS_NAME": "Linux",
+    "SOURCE": ""
+  },
+  "release_type": "ga",
+  "sha1": "76eb406a5b38bfd2e6b5d7693bb312ebaed6623f",
+  "sha256": "3cc6f7e2d5f228caee9bd52803ea96ca6f08c5c313b4b8bac4f43d19c904bd87",
+  "sha512": "2b37f795ff4f9b0b3c4ed3d45b3e51a4d591e2cf7fd69ddfb5a0fcddbcead5b7bf3da66d9d05e01fa726ede32d172696da959785ea7f364e663c7b42d1310975",
+  "size": 33780388,
+  "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-headless_17.0.22~5ea-1_loong64.deb",
+  "vendor": "debian",
+  "version": "17.0.22~5ea-1"
+}

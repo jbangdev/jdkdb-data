@@ -1,0 +1,25 @@
+{
+  "architecture": "arm32-vfp-hflt",
+  "distro": "debian",
+  "features": [
+    "headless",
+    "hard-float"
+  ],
+  "file_type": "deb",
+  "filename": "openjdk-17-jdk-headless_17.0.22~5ea-1_armhf.deb",
+  "image_type": "jdk",
+  "java_version": "17.0.22",
+  "jvm_impl": "hotspot",
+  "last_verified": "2026-12-19",
+  "md5": "ceba25d1985be8c012210eeb2687e2fc",
+  "os": "linux",
+  "release_info": { },
+  "release_type": "ga",
+  "sha1": "5d72e931bd3ee90dd1b183fde6b0882337675ea4",
+  "sha256": "5f9bf05e731f2a413b81a83d1bea1a5738c62c91f24a44585740a5061296c269",
+  "sha512": "5c1d6f4f1737c47b8b4a9e704ffbaf92ab4d5341fea1a976bbd1210c3d17b1745b587e728901b69753129ec2aa22370801e0cf5cf4148505d1da8f5c996bf86d",
+  "size": 68230724,
+  "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jdk-headless_17.0.22~5ea-1_armhf.deb",
+  "vendor": "debian",
+  "version": "17.0.22~5ea-1"
+}
